@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Results</title>
+    <script src="script.js"></script>
+
+</head>
+
+<body>
+    <main>
+        <section>
+        <h1 class="Heading">Student Results </h1>
+        <p class="Description">Enter student information below:</p>
+        <form>
+
+            <input type="text" id="name" name="Student's Name" placeholder="Enter student's name">
+            <br>
+            <input type="text" id="mark" name="Student's Mark" placeholder="Enter student's mark">
+            <button type="button" class="Submit-Btn" onclick="ValidateInput()">Submit</button>
+        </form>
+        <div id="Result">
+
+        </div>
+
+         </section>
+
+
+        <section class="Table-Section">
+            <p>Below is a list of student names and their corresponding marks.</p>
+            <h3>Student Records list</h3>
+            <ol id="Student_Records">
+
+            </ol>
+        </section>
+    </main>
+
+</body>
+
+</html>
